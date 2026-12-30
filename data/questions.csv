@@ -1,0 +1,43 @@
+question,subject,right_line,kept_back
+How many days do I have to return an order?,return-window,returns-2026/return-window,no
+Can I return a sale item after two weeks?,return-window,sale-terms/return-window,no
+When is an order late?,late-order,delivery-guide/late-order,no
+How long does a refund take?,refund-time,returns-2026/refund-time,no
+Who pays for return postage?,return-postage,returns-2026/return-postage,no
+Is delivery free for a ₹600 order?,delivery-cost,delivery-guide/delivery-cost,no
+How long is the warranty on a refurbished phone?,warranty-length,refurbished/warranty-length,no
+Which refunds need a team lead to approve them?,refund-approval,support-2026/refund-approval,no
+How long does it take to deliver a sofa?,delivery-time,large-items/delivery-time,no
+Do returned items have to be unused?,return-condition,returns-2026/return-condition,no
+What is the deadline for sending something back?,return-window,returns-2026/return-window,no
+I bought shoes in the clearance. How long do I have to return them?,return-window,sale-terms/return-window,no
+After how many days is my order counted as late?,late-order,delivery-guide/late-order,no
+When will I get my money back?,refund-time,returns-2026/refund-time,no
+Do I pay to send a return?,return-postage,returns-2026/return-postage,no
+How much must I spend to get free delivery?,delivery-cost,delivery-guide/delivery-cost,no
+What does it cost to deliver a wardrobe?,delivery-cost,large-items/delivery-cost,no
+How soon must support reply to a complaint?,complaint-reply,support-2026/complaint-reply,no
+"Does a ₹3,000 refund need approval?",refund-approval,support-2026/refund-approval,no
+How long is a new kettle under warranty?,warranty-length,warranty/warranty-length,no
+I got a jacket in the sale and it doesn't fit. How long have I got to send it back?,return-window,sale-terms/return-window,no
+How many weeks until my new couch gets here if I order today?,delivery-time,large-items/delivery-time,no
+What guarantee do I get with a refurbished laptop?,warranty-length,refurbished/warranty-length,no
+My basket comes to ₹650. Will I be charged for shipping?,delivery-cost,delivery-guide/delivery-cost,no
+You've received the shoes I sent back. When will I see the money in my account?,refund-time,returns-2026/refund-time,no
+Who covers the courier charge if I send something back?,return-postage,returns-2026/return-postage,no
+I opened the headphones and tried them once. Will you still take them back?,return-condition,returns-2026/return-condition,no
+My parcel still hasn't turned up. How many days before you count it as overdue?,late-order,delivery-guide/late-order,no
+"Customer wants ₹3,500 back. Can I process it myself or does my manager need to sign it off?",refund-approval,support-2026/refund-approval,no
+how quickly do we have to get back to an unhappy customer,complaint-reply,support-2026/complaint-reply,no
+"bought a jacket from the clearance section and it doesnt fit, how long do i have to send it back",return-window,sale-terms/return-window,yes
+"you got my parcel back on monday, when will i see the money in my account??",refund-time,returns-2026/refund-time,yes
+"Do I still pay shipping on a ₹25,000 sofa, or is it free at that price?",delivery-cost,large-items/delivery-cost,yes
+My headphones died after 8 months of normal use. Are they still covered?,warranty-length,warranty/warranty-length,yes
+"Can I sign off a ₹3,500 refund on my own or does my team lead have to ok it?",refund-approval,support-2026/refund-approval,yes
+"when will my new wardrobe get here, orderd it this morning",delivery-time,large-items/delivery-time,yes
+"Customer wants to send back a kettle she received 3 weeks ago, bought at full price. Is she still in time?",return-window,returns-2026/return-window,yes
+"got a refurb phone from you last week, how long is the warrenty on it",warranty-length,refurbished/warranty-length,yes
+Ordered 16 days ago and still nothing. Does that count as overdue yet?,late-order,delivery-guide/late-order,yes
+how much do you charge to bring a refrigerator to my house,delivery-cost,large-items/delivery-cost,yes
+Threw away the packaging already but never used the toaster. Can it still go back?,return-condition,returns-2026/return-condition,yes
+An angry customer wrote in at 9am today about a rude driver. By when do we have to answer him?,complaint-reply,support-2026/complaint-reply,yes

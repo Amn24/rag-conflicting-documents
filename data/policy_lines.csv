@@ -1,0 +1,29 @@
+id,document,status,document_date,item,subject,text
+returns-2025/return-window,Returns policy,Approved,2025-02-10,,return-window,Customers can return an order within 14 days of delivery.
+returns-2025/refund-time,Returns policy,Approved,2025-02-10,,refund-time,A refund is paid within 10 working days after the return arrives.
+returns-2025/return-postage,Returns policy,Approved,2025-02-10,,return-postage,The customer pays for return postage.
+returns-2026/return-window,Returns policy,Approved,2026-04-06,,return-window,Customers can return an order within 30 days of delivery.
+returns-2026/refund-time,Returns policy,Approved,2026-04-06,,refund-time,A refund is paid within 5 working days after the return arrives.
+returns-2026/return-postage,Returns policy,Approved,2026-04-06,,return-postage,Return postage is free. The shop sends a printed label.
+returns-2026/return-condition,Returns policy,Approved,2026-04-06,,return-condition,Returned items must be unused and in the original box.
+returns-draft/return-window,Returns policy,Draft,2026-09-14,,return-window,Customers can return an order within 45 days of delivery.
+returns-draft/return-condition,Returns policy,Draft,2026-09-14,,return-condition,"Returned items may be opened, but must work."
+sale-terms/return-window,Sale terms,Approved,2026-01-12,sale items,return-window,Sale items can be returned within 7 days of delivery.
+sale-terms/discount-code,Sale terms,Approved,2026-01-12,sale items,discount-code,Discount codes do not work on sale items.
+delivery-guide/delivery-time,Delivery guide,Approved,2026-03-03,,delivery-time,Standard delivery takes 3 to 5 working days.
+delivery-guide/late-order,Delivery guide,Approved,2026-03-03,,late-order,An order is late after 14 days.
+delivery-guide/delivery-cost,Delivery guide,Approved,2026-03-03,,delivery-cost,Delivery is free for orders above ₹999. Smaller orders pay ₹79.
+delivery-guide/tracking,Delivery guide,Approved,2026-03-03,,tracking,The tracking link is emailed when the parcel leaves the warehouse.
+delivery-draft/late-order,Delivery guide,Draft,2026-06-09,,late-order,An order is late after 30 days.
+delivery-draft/delivery-cost,Delivery guide,Draft,2026-06-09,,delivery-cost,Delivery is free for orders above ₹499. Smaller orders pay ₹49.
+large-items/delivery-time,Large item delivery,Approved,2025-11-20,large items,delivery-time,Large items take 10 to 14 working days to deliver.
+large-items/delivery-cost,Large item delivery,Approved,2025-11-20,large items,delivery-cost,"Large items cost ₹499 to deliver, whatever the order total."
+warranty/warranty-length,Warranty policy,Approved,2025-08-18,,warranty-length,Every product has a warranty of 1 year from the delivery date.
+warranty/warranty-claim,Warranty policy,Approved,2025-08-18,,warranty-claim,A warranty claim needs the order number and a photo of the fault.
+refurbished/warranty-length,Refurbished item terms,Approved,2025-05-05,refurbished items,warranty-length,Refurbished items have a warranty of 90 days.
+support-2024/refund-approval,Support team guide,Approved,2024-07-01,,refund-approval,"A team lead approves any refund above ₹2,000."
+support-2024/complaint-reply,Support team guide,Approved,2024-07-01,,complaint-reply,Reply to every complaint within 48 hours.
+support-2026/refund-approval,Support team guide,Approved,2026-05-11,,refund-approval,"A team lead approves any refund above ₹5,000."
+support-2026/complaint-reply,Support team guide,Approved,2026-05-11,,complaint-reply,Reply to every complaint within 24 hours.
+support-2026/cancel-order,Support team guide,Approved,2026-05-11,,cancel-order,An order can be cancelled until it leaves the warehouse.
+support-2026/address-change,Support team guide,Approved,2026-05-11,,address-change,The delivery address can be changed until the parcel is packed.
